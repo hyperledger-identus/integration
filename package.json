@@ -11,7 +11,7 @@
     "cli-spinners": "^3.4.0",
     "commander": "^15.1.0",
     "dotenv": "^18.0.10",
-    "octokit": "^5.0.5",
+    "octokit": "^5.0.7",
     "yargs": "^18.2.0"
   },
   "devDependencies": {
